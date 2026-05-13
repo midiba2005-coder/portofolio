@@ -1,0 +1,335 @@
+/* GENERAL */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FEF3C7;
+    color: #1F2937;
+}
+
+/* HEADER */
+
+.header {
+    background-color: #111827;
+    padding: 15px;
+}
+
+.top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.top img {
+    width: 70px;
+}
+
+.top h1 {
+    color: #F9FAFB;
+    font-size: 28px;
+}
+
+/* MENU */
+
+nav {
+    text-align: center;
+    margin-top: 15px;
+}
+
+nav a {
+    color: #F9FAFB;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #D97706;
+}
+
+/* HERO */
+
+.hero {
+    background-image: url("grande image.jpeg");
+    background-size: cover;
+    background-position: center;
+
+    height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    background-color: rgba(0,0,0,0.5);
+    padding: 30px;
+    text-align: center;
+    color: white;
+    border-radius: 10px;
+}
+
+.overlay h2 {
+    font-size: 35px;
+}
+
+.overlay p {
+    font-size: 18px;
+}
+
+.overlay a {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #D97706;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.overlay a:hover {
+    background-color: #92400E;
+}
+
+/* PRESENTATION */
+
+.presentation {
+    text-align: center;
+    padding: 40px;
+}
+
+.presentation h2 {
+    color: #92400E;
+}
+
+/* TITRES */
+
+.titre {
+    text-align: center;
+    padding: 30px;
+}
+
+.titre h2 {
+    color: #92400E;
+    font-size: 32px;
+}
+
+/* COLLECTIONS */
+
+.collections {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.box {
+    width: 280px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+
+    text-align: center;
+}
+
+.box img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.box h3 {
+    color: #92400E;
+    padding: 10px;
+}
+
+/* PRODUITS */
+
+.produits {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 260px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #92400E;
+}
+
+.card p {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* ABOUT */
+
+.about {
+    text-align: center;
+    padding: 40px;
+}
+
+.about img {
+    width: 80%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    padding: 40px;
+}
+
+form {
+    width: 350px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+}
+
+input,
+textarea {
+    margin: 10px 0;
+    padding: 12px;
+    border: 1px solid #D97706;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #D97706;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #92400E;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: #111827;
+    color: #F9FAFB;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 40px;
+}
+
+.footer h3 {
+    color: #D97706;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* RESPONSIVE TABLETTE */
+
+@media screen and (max-width: 992px) {
+
+    .overlay h2 {
+        font-size: 28px;
+    }
+
+    .collections,
+    .produits {
+        gap: 20px;
+    }
+
+}
+
+/* RESPONSIVE TELEPHONE */
+
+@media screen and (max-width: 768px) {
+
+    .top {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: block;
+        margin: 12px 0;
+    }
+
+    .hero {
+        height: 400px;
+        padding: 20px;
+    }
+
+    .overlay h2 {
+        font-size: 24px;
+    }
+
+    .overlay p {
+        font-size: 16px;
+    }
+
+    .collections,
+    .produits {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    form {
+        width: 90%;
+    }
+
+    .about img {
+        width: 95%;
+    }
+
+}
+
+/* PETITS TELEPHONES */
+
+@media screen and (max-width: 480px) {
+
+    .top h1 {
+        font-size: 22px;
+    }
+
+    .overlay {
+        padding: 20px;
+    }
+
+    .overlay h2 {
+        font-size: 20px;
+    }
+
+    .overlay p {
+        font-size: 14px;
+    }
+
+    .box,
+    .card {
+        width: 90%;
+    }
+
+}
